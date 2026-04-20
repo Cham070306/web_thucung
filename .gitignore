@@ -1,0 +1,11 @@
+/vendor/
+/node_modules/
+/.env
+/.idea/
+/.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+/assets/uploads/*
+!/assets/uploads/.gitkeep
